@@ -1,0 +1,16 @@
+﻿{
+  "Name": "PasswordField",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "JK_H2XJOE0uv5ylx-ytRnQ",
+  "Reference": "6ztubCTUek6wjItfyCeQyQ/JK_H2XJOE0uv5ylx-ytRnQ",
+  "ParentRef": "6ztubCTUek6wjItfyCeQyQ/NoikLl2zS0a2XQ3-aCVtIg",
+  "Created": "2026-03-27T14:49:05.9836895Z",
+  "Updated": "2026-04-02T12:51:30.3141136Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

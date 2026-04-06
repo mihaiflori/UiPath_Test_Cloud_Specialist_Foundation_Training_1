@@ -1,0 +1,16 @@
+﻿{
+  "Name": "WelcomeMessage",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "Nq_y24ELcUqfj3r23cdz1g",
+  "Reference": "6ztubCTUek6wjItfyCeQyQ/Nq_y24ELcUqfj3r23cdz1g",
+  "ParentRef": "6ztubCTUek6wjItfyCeQyQ/J34zoVPv5UmisMYb5x_03A",
+  "Created": "2026-03-27T14:51:04.1321912Z",
+  "Updated": "2026-03-27T14:51:29.5933548Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

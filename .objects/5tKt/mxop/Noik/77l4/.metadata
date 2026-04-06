@@ -1,0 +1,16 @@
+﻿{
+  "Name": "EmailField",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "77l47xeSSkyn84roqshAlw",
+  "Reference": "6ztubCTUek6wjItfyCeQyQ/77l47xeSSkyn84roqshAlw",
+  "ParentRef": "6ztubCTUek6wjItfyCeQyQ/NoikLl2zS0a2XQ3-aCVtIg",
+  "Created": "2026-03-27T14:49:05.875542Z",
+  "Updated": "2026-04-02T12:51:25.4077501Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

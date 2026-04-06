@@ -1,0 +1,16 @@
+﻿{
+  "Name": "LogoutButton",
+  "Type": "Element",
+  "TaxonomyType": "Element",
+  "Id": "twfAHuRIR0aT4pTaMIai2A",
+  "Reference": "6ztubCTUek6wjItfyCeQyQ/twfAHuRIR0aT4pTaMIai2A",
+  "ParentRef": "6ztubCTUek6wjItfyCeQyQ/J34zoVPv5UmisMYb5x_03A",
+  "Created": "2026-03-30T14:26:26.2370499Z",
+  "Updated": "2026-03-30T14:27:24.3734165Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

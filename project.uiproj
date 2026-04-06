@@ -1,0 +1,6 @@
+{
+  "Name": "UiPath_Test_Cloud_Specialist_Foundation_Training_1",
+  "ProjectType": "Tests",
+  "Description": "Test Automation Project",
+  "MainFile": "Main.xaml"
+}

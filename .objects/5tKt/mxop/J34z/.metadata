@@ -1,0 +1,15 @@
+﻿{
+  "Name": "Dashboard",
+  "Type": "Screen",
+  "Id": "J34zoVPv5UmisMYb5x_03A",
+  "Reference": "6ztubCTUek6wjItfyCeQyQ/J34zoVPv5UmisMYb5x_03A",
+  "ParentRef": "6ztubCTUek6wjItfyCeQyQ/mxop1A1bxkuy57VPFPZQ0A",
+  "Created": "2026-03-27T14:50:39.3105954Z",
+  "Updated": "2026-03-27T14:50:43.6640026Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

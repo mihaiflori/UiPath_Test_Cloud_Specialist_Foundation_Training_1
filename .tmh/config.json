@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://staging.uipath.com/uipathlabstestcloud/playground/testmanager_",
+  "defaultProject": {
+    "id": "397e46f9-11a9-0000-17a7-0b4974625c86",
+    "name": "MihaiF - ACME Testing",
+    "key": "MFS"
+  }
+}
